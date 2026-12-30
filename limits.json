@@ -1,0 +1,14 @@
+{
+    "_status": "UNVERIFIED TEMPLATE - fill from a licensed copy of the standard",
+    "requireDistinct": null,
+    "audio": {
+        "high":   { "pulsesPerBurst": null, "pulseDur_s": null, "f0_Hz": null },
+        "medium": { "pulsesPerBurst": null, "pulseDur_s": null, "f0_Hz": null },
+        "low":    { "pulsesPerBurst": null, "pulseDur_s": null, "f0_Hz": null }
+    },
+    "light": {
+        "high":   { "flash_Hz": null, "duty": null, "colour": null },
+        "medium": { "flash_Hz": null, "duty": null, "colour": null },
+        "low":    { "flash_Hz": null, "duty": null, "colour": null }
+    }
+}
